@@ -20,7 +20,7 @@ if st.button("Buat Copywriting Sekarang!"):
     else:
         try:
             genai.configure(api_key=api_key)
-            model = genai.GenerativeModel('gemini-2.0-flash')
+            model = genai.GenerativeModel('gemini-3.8-flash')
             prompt = f"Buatkan 3 pilihan judul yang SEO-friendly untuk Shopee dan 1 deskripsi persuasif yang menjual untuk produk: {product_name} dengan keunggulan: {product_benefit}. Gunakan bahasa Indonesia yang menarik."
             
             response = model.generate_content(prompt)
